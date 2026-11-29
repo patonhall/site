@@ -1,53 +1,75 @@
 {
-  "updated": "2026-11-24 05:56",
+  "updated": "2026-11-29 20:25",
   "sourceName": "aisstream.io (terrestrial AIS)",
   "sourceUrl": "https://aisstream.io/",
   "windowSeconds": 110,
   "vessels": [
     {
-      "mmsi": 316002063,
-      "name": "SEA EAGLE II",
+      "mmsi": 316001836,
+      "name": "CSL TADOUSSAC",
       "type": "",
-      "lat": 43.27435,
-      "lon": -79.84373,
-      "km": 1.8,
-      "seen": "2026-11-24 05:55",
+      "lat": 43.27984,
+      "lon": -79.79246,
+      "km": 4.8,
+      "seen": "2026-11-29 20:24",
       "sog": 0,
-      "status": "Moored"
+      "status": "Under way"
     },
     {
-      "mmsi": 304068000,
-      "name": "SIVUMUT",
-      "type": "",
-      "lat": 43.2698,
-      "lon": -79.78276,
-      "km": 5.9,
-      "seen": "2026-11-24 05:56",
-      "sog": 0,
-      "status": "Moored"
-    },
-    {
-      "mmsi": 316009423,
-      "name": "RADIUM YELLOWKNIFE",
-      "type": "Service",
-      "lat": 43.63538,
-      "lon": -79.39478,
-      "km": 53.1,
-      "seen": "2026-11-24 05:55",
-      "sog": 0,
+      "mmsi": 316001701,
+      "name": "JOHN D LEITCH",
+      "type": "Cargo",
+      "lat": 43.38962,
+      "lon": -79.43365,
+      "km": 35.4,
+      "seen": "2026-11-29 20:25",
+      "sog": 4.7,
       "status": "Under way",
-      "destination": "TORONTO"
+      "destination": "HAMILTON"
     },
     {
-      "mmsi": 316045066,
-      "name": "MV ONGIARA",
+      "mmsi": 316050404,
+      "name": "DAVID HORNELL",
       "type": "",
-      "lat": 43.64054,
-      "lon": -79.3744,
-      "km": 54.7,
-      "seen": "2026-11-24 05:55",
+      "lat": 43.63374,
+      "lon": -79.39758,
+      "km": 52.9,
+      "seen": "2026-11-29 20:24",
       "sog": 0,
-      "status": "Undefined"
+      "status": "Under way"
+    },
+    {
+      "mmsi": 316006562,
+      "name": "OMNI COASTAL",
+      "type": "",
+      "lat": 43.63668,
+      "lon": -79.39161,
+      "km": 53.4,
+      "seen": "2026-11-29 20:25",
+      "sog": 0,
+      "status": "Moored"
+    },
+    {
+      "mmsi": 316046951,
+      "name": "TORONTO ELITE",
+      "type": "",
+      "lat": 43.63887,
+      "lon": -79.37991,
+      "km": 54.3,
+      "seen": "2026-11-29 20:24",
+      "sog": 0,
+      "status": "Moored"
+    },
+    {
+      "mmsi": 316009457,
+      "name": "KAMINISTIQUA",
+      "type": "",
+      "lat": 43.1322,
+      "lon": -79.19296,
+      "km": 56.1,
+      "seen": "2026-11-29 20:25",
+      "sog": 0,
+      "status": "Under way"
     }
   ]
 }
